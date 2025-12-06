@@ -61,7 +61,7 @@ export default function Projects() {
                   {project.technologies.map((tech) => (
                     <span
                       key={tech}
-                      className="text-xs px-3 py-1 bg-accent/10 border border-accent/30 rounded-full text-accent-foreground"
+                      className="text-xs px-3 py-1 bg-blue-500/10 border border-blue-500/20 rounded-full text-blue-600 dark:text-blue-400 font-medium"
                     >
                       {tech}
                     </span>
